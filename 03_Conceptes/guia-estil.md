@@ -7,7 +7,7 @@ tipus: concepte
 
 # Guia d'estil
 
-Una guia d'estil és la llista de decisions visuals del projecte: colors, tipografies, espaiats i components, amb els seus valors exactes.
+Una guia d'estil és la llista de decisions visuals del projecte: colors, tipografies, espaiats i components, amb els seus valors exactes. Cada valor és un **token**: un nom únic que es fa servir a tot el projecte en lloc d'escriure el número o el color a mà.
 
 ## Per a qui serveix
 

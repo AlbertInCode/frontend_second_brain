@@ -33,6 +33,10 @@ Tres decisions, i totes tenen un número:
 
 Una per als títols i una per al text. Dues. Si el disseny no funciona amb dues, no funciona amb cinc.
 
+## Escala, pes i parella
+
+Tria tres mides: 16 px per al text, 24 px per als títols de secció i 32 px per al títol de pàgina. El pes compta: 400 per al text, 600 per a botons i subtítols, i 700 per als títols. La parella ha de tenir contrast: una família amb serif i una sans, o dues sans de formes molt diferents.
+
 ## L'error típic
 
 Posar text amb `font-size: 12px` perquè «hi cap més». Sí, hi cap: i no es llegeix. Si no hi cap, treu contingut, no mida.

@@ -7,7 +7,7 @@ tipus: concepte
 
 # Color i contrast
 
-El color no és decoració: és informació i és llegibilitat. El contrast és la diferència de lluminositat entre el text i el fons.
+El color no és decoració: és informació i és llegibilitat. El contrast és la diferència de lluminositat entre el text i el fons. Aquesta nota tracta el contrast i la llegibilitat; per triar la paleta i repartir-la, mira [[teoria-del-color]] i [[regla-60-30-10]].
 
 ## Per a què serveix
 

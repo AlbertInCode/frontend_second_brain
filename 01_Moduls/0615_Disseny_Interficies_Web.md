@@ -24,7 +24,7 @@ Aquest és el mòdul de les 2 hores setmanals de disseny. No és un mòdul d'art
 | RA 3 | Preparar imatge, àudio i vídeo per al web, i conèixer les llicències. | [[S08]], [[S09]], [[S13]], [[S14]] |
 | RA 4 | Integrar contingut multimèdia i elements interactius en un document web. | [[S07]] |
 | RA 5 | Fer interfícies accessibles i verificar-les amb les pautes WCAG i amb eines. | [[S13]], [[S14]] |
-| RA 6 | Fer interfícies usables i comprovar-ho en diversos navegadors i dispositius. | No apareix a les setmanes 01–14 |
+| RA 6 | Fer interfícies usables i comprovar-ho en diversos navegadors i dispositius. | Comença a la setmana 15 |
 
 ## Com llegir aquesta taula
 

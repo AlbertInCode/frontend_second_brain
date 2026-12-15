@@ -7,7 +7,7 @@ tipus: concepte
 
 # Wireframe
 
-Un wireframe és el dibuix d'una pantalla amb caixes, sense colors ni imatges. Només diu què hi ha i on.
+Un wireframe és el dibuix d'una pantalla amb caixes, sense colors ni imatges. Només diu què hi ha i on. Aquesta nota explica la pantalla solta; el recorregut entre pantalles i passos és a [[wireframe-de-flux]].
 
 ## Per a què serveix
 
@@ -39,6 +39,7 @@ Començar pel color i les imatges. Quan la pàgina és maca però ningú troba e
 
 - [[S03]]: primer wireframe.
 - [[S06]]: el wireframe es converteix en Flexbox.
+- [[wireframe-de-flux]]: recorregut entre pantalles.
 
 ## Comprova-ho
 
