@@ -13,15 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02_Setmanes/S01.md",
+                "file": "03_Conceptes/seleccionar-elements.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "S01"
+              "title": "seleccionar-elements"
+            }
+          },
+          {
+            "id": "4e400032b30918ac",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -188,12 +199,16 @@
       "bases:Create new base": false
     }
   },
-  "active": "dea11bbf8866a023",
+  "active": "4e400032b30918ac",
   "lastOpenFiles": [
+    "99_Plantilles/Plantilla_Concepte.md",
+    "99_Plantilles/Plantilla_Setmana.md",
+    "03_Conceptes/seleccionar-elements.md",
+    "02_Setmanes/S07.md",
     "00_Inici.md",
+    "02_Setmanes/S01.md",
     "04_Exercicis/E07.md",
     "04_Exercicis/E14.md",
-    "02_Setmanes/S01.md",
     "04_Exercicis/E13.md",
     "04_Exercicis/E12.md",
     "04_Exercicis/E11.md",
@@ -213,10 +228,6 @@
     "02_Setmanes/S11.md",
     "02_Setmanes/S10.md",
     "02_Setmanes/S09.md",
-    "02_Setmanes/S08.md",
-    "02_Setmanes/S07.md",
-    "02_Setmanes/S06.md",
-    "99_Plantilles/Plantilla_Setmana.md",
     "02_Setmanes"
   ]
 }
