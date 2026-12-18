@@ -63,6 +63,10 @@ Els projectes **no són els projectes reals de classe**, serveixen per l'estudi 
 - **Gràfic:** el gràfic de relacions mostra com es connecten les notes. Serveix per veure quins conceptes són centrals: els que tenen moltes línies són els que més es fan servir.
 - **Enrere:** `Alt` + `←` torna a la nota anterior.
 
+## Pràctica de Nadal
+
+La pràctica individual de vacances és a [xmas/README.md](../xmas/README.md). Fa servir les notes d'aquest vault.
+
 ## Dues regles
 
 - **Escriu el codi tu.** Copiar una pràctica que funciona i no entendre-la és temps perdut. La comprovació de cada setmana està pensada perquè no puguis enganyar-te.
